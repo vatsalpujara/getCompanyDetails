@@ -1,0 +1,347 @@
+[
+  {
+    "company_name": "Meta",
+    "classification": {
+      "model": "Both",
+      "evidence": {
+        "value": "GTM type B2B and B2C",
+        "source_url": "https://akta.pro/company-profiles/02im848/meta-platforms",
+        "confidence": "Verified"
+      }
+    },
+    "profile": {
+      "summary": {
+        "value": "Meta Platforms operates the Facebook, Instagram, WhatsApp, Messenger, and Threads family of apps serving 3.56 billion daily active users, generating approximately 98% of revenue from advertising while expanding into AI infrastructure, cloud computing, and custom AI hardware.",
+        "source_url": "https://akta.pro/company-profiles/02im848/meta-platforms",
+        "confidence": "Verified"
+      },
+      "size": {
+        "value": "77,986 full-time employees as of March 31, 2026",
+        "source_url": "https://www.makerstations.io/meta-employee-statistics#:~:text=Meta%20reported%2078%2C865%20full%2Dtime,to%20fill%206%2C000%20open%20positions.",
+        "confidence": "Verified"
+      },
+      "locations": {
+        "value": "1 Hacker Way, Menlo Park, California 94025, United States, with a global footprint spanning 30+ countries including offices in New York, London, Dublin, Singapore, and Tel Aviv.",
+        "source_url": "https://www.getstealery.com/blog/hq-locations/meta-headquarters-office-locations",
+        "confidence": "Verified"
+      },
+      "recent_news": {
+        "value": "Meta laid off approximately 8,000 workers in May 2026 and cancelled plans to fill 6,000 open positions while reassigning 7,000 employees to AI-focused teams.",
+        "source_url": "https://www.makerstations.io/meta-employee-statistics#:~:text=Meta%20reported%2078%2C865%20full%2Dtime,to%20fill%206%2C000%20open%20positions.",
+        "confidence": "Verified"
+      }
+    },
+    "competitors": [
+      {
+        "value": "Alphabet",
+        "source_url": "https://www.companieshistory.com/meta-competitors",
+        "confidence": "Verified"
+      },
+      {
+        "value": "ByteDance",
+        "source_url": "https://www.companieshistory.com/meta-competitors",
+        "confidence": "Verified"
+      },
+      {
+        "value": "Snap",
+        "source_url": "https://www.companieshistory.com/meta-competitors",
+        "confidence": "Verified"
+      }
+    ],
+    "decision_makers": [
+      {
+        "value": "Mark Zuckerberg - Founder, Chairman and Chief Executive Officer",
+        "source_url": "https://www.meta.com/about/leadership",
+        "confidence": "Verified"
+      },
+      {
+        "value": "Susan Li - Chief Financial Officer",
+        "source_url": "https://www.meta.com/about/leadership",
+        "confidence": "Verified"
+      },
+      {
+        "value": "Javier Olivan - Chief Operating Officer",
+        "source_url": "https://www.meta.com/about/leadership",
+        "confidence": "Verified"
+      },
+      {
+        "value": "Andrew 'Boz' Bosworth - Chief Technology Officer",
+        "source_url": "https://www.meta.com/about/leadership",
+        "confidence": "Verified"
+      }
+    ],
+    "meeting_prep": {
+      "discovery_questions": [
+        "How is Meta's recent restructuring and workforce pivot toward AI teams impacting your current infrastructure and tool procurement decisions?",
+        "With the introduction of tiered Plus subscriptions and advanced business tiers up to $49.99/month, how are you evaluating ROI across traditional advertising versus new monetization streams?",
+        "Given your usage-based AI model pricing positioned significantly below competitors, what strategies are you deploying to scale adoption among enterprise customers?"
+      ],
+      "objections": [
+        {
+          "objection": "We already build and manage our custom AI infrastructure in-house, so we don't need external vendor platforms.",
+          "response": "While Meta has massive proprietary AI hardware and infrastructure, our solution integrates seamlessly to accelerate deployment times and optimize your specific multi-tiered workflows without distracting your internal engineering clusters."
+        },
+        {
+          "objection": "Our budgets are currently tight due to recent organizational restructuring and cost-efficiency measures.",
+          "response": "Our platform is designed precisely to drive cost efficiencies and operational streamlining, matching your focus on high-ROI initiatives so you can do more with your streamlined headcount."
+        }
+      ]
+    },
+    "generated_at": "2026-12-10 01:24"
+  },
+  {
+    "company_name": "jio",
+    "classification": {
+      "model": "Both",
+      "evidence": {
+        "value": "Jio operates a B2C model providing mobile and broadband subscriptions to individual consumers and a B2B model via JioBusiness offering managed services to enterprises, MSMEs, and government entities.",
+        "source_url": "https://akta.pro/company-profiles/0006x2p/jio",
+        "confidence": "Verified"
+      }
+    },
+    "profile": {
+      "summary": {
+        "value": "Jio is a leading Indian telecommunications and digital services company, a subsidiary of Jio Platforms Limited, known for its extensive 4G/5G network, fixed wireless access, and bundled digital ecosystem.",
+        "source_url": "https://tavily.com/knowledge/company/uN37uv3lBmk5",
+        "confidence": "Verified"
+      },
+      "size": {
+        "value": "101,007 employees",
+        "source_url": "https://profiles.crustdata.com/company/jio",
+        "confidence": "Verified"
+      },
+      "locations": {
+        "value": "Headquartered in Navi Mumbai (Ghansoli), Maharashtra, India, with a presence across India through regional and zonal offices.",
+        "source_url": "https://hemantseo9.wordpress.com/2025/09/09/complete-list-of-jio-offices-in-india-2025-update",
+        "confidence": "Verified"
+      },
+      "recent_news": {
+        "value": "Jio successfully completed an IPO in October 2026 and continues to compete heavily with Bharti Airtel for market share in the Indian telecom sector.",
+        "source_url": "https://www.hustlememo.com/companies/jio-platforms",
+        "confidence": "Verified"
+      }
+    },
+    "competitors": [
+      {
+        "value": "Bharti Airtel",
+        "source_url": "https://www.angelone.in/news/ipos/who-are-jio-s-competitors-a-look-at-airtel-vodafone-and-bsnl",
+        "confidence": "Verified"
+      },
+      {
+        "value": "Vodafone Idea (Vi)",
+        "source_url": "https://www.angelone.in/news/ipos/who-are-jio-s-competitors-a-look-at-airtel-vodafone-and-bsnl",
+        "confidence": "Verified"
+      },
+      {
+        "value": "BSNL",
+        "source_url": "https://www.angelone.in/news/ipos/who-are-jio-s-competitors-a-look-at-airtel-vodafone-and-bsnl",
+        "confidence": "Verified"
+      }
+    ],
+    "decision_makers": [
+      {
+        "value": "Pankaj Pawar, CEO",
+        "source_url": "https://www.hustlememo.com/companies/jio-platforms",
+        "confidence": "Verified"
+      },
+      {
+        "value": "Akash Ambani, Managing Director",
+        "source_url": "https://www.hustlememo.com/companies/jio-platforms",
+        "confidence": "Verified"
+      },
+      {
+        "value": "Mukesh Ambani, Chairman",
+        "source_url": "https://www.hustlememo.com/companies/jio-platforms",
+        "confidence": "Verified"
+      }
+    ],
+    "meeting_prep": {
+      "discovery_questions": [
+        "How are you currently optimizing your enterprise connectivity infrastructure to support the scaling demands of your digital operations?",
+        "In what ways are you leveraging Jio's integrated digital ecosystem to reduce operational overhead for your MSME/Enterprise divisions?",
+        "What specific challenges are you facing in managing high-volume data traffic while maintaining quality of service for your end-users?"
+      ],
+      "objections": [
+        {
+          "objection": "Jio's services are primarily consumer-focused and may lack the specialized enterprise features of incumbents.",
+          "response": "JioBusiness provides custom-designed, quote-based managed services specifically for Large Enterprise and MSME tiers, offering vertical integration that competitors often lack."
+        },
+        {
+          "objection": "The current ARPU growth trend indicates rising costs for our organization.",
+          "response": "Our focus is on delivering superior value through bundled digital services, reducing the need for disparate vendor solutions, which provides better long-term cost efficiency."
+        }
+      ]
+    },
+    "generated_at": "2026-12-10 01:24"
+  },
+  {
+    "company_name": "Google",
+    "classification": {
+      "model": "Both",
+      "evidence": {
+        "value": "Google’s portfolio spans both B2B and B2C-like experiences, offering direct B2B solutions like Google Workspace and Google Cloud Platform, as well as consumer-facing services and products.",
+        "source_url": "https://smartbuy.alibaba.com/b2b/is-google-b2b-or-b2c",
+        "confidence": "Verified"
+      }
+    },
+    "profile": {
+      "summary": {
+        "value": "Google is an American technology company focusing on SaaS services, hardware consumer products, and enterprise services, generating a vast portion of its revenue from online advertising, cloud services, and subscriptions.",
+        "source_url": "https://medium.com/@debasishsinha/google-business-model-and-want-to-know-how-google-makes-money-read-this-one-e501ba1ae0e0",
+        "confidence": "Verified"
+      },
+      "size": {
+        "value": "As of June 2026, Alphabet reported a global headcount of 186,000 full-time employees.",
+        "source_url": "https://countly.net/google-employees-2026-headcount-revenue-growth",
+        "confidence": "Verified"
+      },
+      "locations": {
+        "value": "Google's headquarters is located at 1600 Amphitheatre Parkway, Mountain View, California 94043 (the Googleplex), with operations across 170+ cities and 60+ countries.",
+        "source_url": "https://www.getstealery.com/blog/hq-locations/google-headquarters-office-locations#asia-pacific",
+        "confidence": "Verified"
+      },
+      "recent_news": {
+        "value": "Google Cloud revenue grew significantly reaching $20 billion in Q1 2026, while Alphabet began recognizing revenue from its own TPU AI chips and surging AI hiring.",
+        "source_url": "https://www.companieshistory.com/google-competitors#respond",
+        "confidence": "Verified"
+      }
+    },
+    "competitors": [
+      {
+        "value": "Microsoft",
+        "source_url": "https://fourweekmba.com/google-competitors",
+        "confidence": "Verified"
+      },
+      {
+        "value": "Amazon",
+        "source_url": "https://fourweekmba.com/google-competitors",
+        "confidence": "Verified"
+      },
+      {
+        "value": "Meta Platforms",
+        "source_url": "https://www.companieshistory.com/google-competitors#respond",
+        "confidence": "Verified"
+      }
+    ],
+    "decision_makers": [
+      {
+        "value": "Sundar Pichai, CEO of Google and Alphabet Inc.",
+        "source_url": "https://ceotenure.com/company/alphabet/ceo-history",
+        "confidence": "Verified"
+      },
+      {
+        "value": "Ruth Porat, CFO & Senior VP",
+        "source_url": "https://www.comparably.com/companies/google/executive-team",
+        "confidence": "Verified"
+      },
+      {
+        "value": "Benjamin Fried, CIO",
+        "source_url": "https://www.comparably.com/companies/google/executive-team",
+        "confidence": "Verified"
+      }
+    ],
+    "meeting_prep": {
+      "discovery_questions": [
+        "How is Google optimizing its infrastructure to manage the rapidly increasing demand for AI workloads across Google Cloud?",
+        "What strategies are being deployed to defend search market share against emerging AI-powered search rivals like OpenAI and Perplexity?",
+        "How are enterprise subscription products like Google Workspace evolving to capture higher lifetime value in competitive segments?"
+      ],
+      "objections": [
+        {
+          "objection": "We already utilize our own proprietary AI chips (TPUs) and infrastructure, so we don't need external vendor solutions.",
+          "response": "Acknowledge Google's cutting-edge hardware investments while highlighting how complementary third-party integrations or hybrid multi-cloud tools can further optimize development pipelines and scale workloads without friction."
+        },
+        {
+          "objection": "Our current advertising and cloud spend is already heavily locked into internal attribution and optimized platforms like GCP and Google Ads.",
+          "response": "Frame the discussion around incremental efficiency gains, showing how advanced cross-platform data analytics and specialized AI models can uncover untapped revenue streams and improve ROI on existing campaigns."
+        }
+      ]
+    },
+    "generated_at": "2026-12-10 01:25"
+  },
+  {
+    "company_name": "netflix",
+    "classification": {
+      "model": "B2C",
+      "evidence": {
+        "value": "Netflix operates fundamentally as a B2C platform with peripheral B2B interactions through content licensing, device integration, and telecom bundling.",
+        "source_url": "https://smartbuy.alibaba.com/b2b/what-kind-of-business-is-netflix-b2b",
+        "confidence": "Verified"
+      }
+    },
+    "profile": {
+      "summary": {
+        "value": "Netflix, Inc. is a global streaming entertainment service offering subscription-based movies, TV series, and original content across more than 190 countries.",
+        "source_url": "https://corpdigest.com/company/netflix/competitive-strategy",
+        "confidence": "Inferred"
+      },
+      "size": {
+        "value": "Netflix had about 16,000 full-time employees at 31 December 2025, or approximately 17,877 total employees worldwide as of June 2026.",
+        "source_url": "https://fourweekmba.com/netflix-employees",
+        "confidence": "Verified"
+      },
+      "locations": {
+        "value": "Netflix is headquartered at 100 Winchester Circle, Los Gatos, California 95032-1815, United States.",
+        "source_url": "https://www.company-headquarters.com/netflix-headquarters",
+        "confidence": "Verified"
+      },
+      "recent_news": {
+        "value": "Netflix agreed to buy Warner Bros. Discovery's studios and streaming business, but WBD terminated that deal in February 2026 for a superior offer from Paramount Skydance.",
+        "source_url": "https://fourweekmba.com/netflix-competitors",
+        "confidence": "Verified"
+      }
+    },
+    "competitors": [
+      {
+        "value": "Disney+",
+        "source_url": "https://corpdigest.com/company/netflix/competitive-strategy",
+        "confidence": "Verified"
+      },
+      {
+        "value": "YouTube",
+        "source_url": "https://corpdigest.com/company/netflix/competitive-strategy",
+        "confidence": "Verified"
+      },
+      {
+        "value": "Amazon Prime Video",
+        "source_url": "https://corpdigest.com/company/netflix/competitive-strategy",
+        "confidence": "Verified"
+      }
+    ],
+    "decision_makers": [
+      {
+        "value": "Ted Sarandos, Co-Chief Executive Officer",
+        "source_url": "https://derrick-app.com/company/netflix/executives",
+        "confidence": "Verified"
+      },
+      {
+        "value": "Greg Peters, Co-CEO",
+        "source_url": "https://derrick-app.com/company/netflix/executives",
+        "confidence": "Verified"
+      },
+      {
+        "value": "Reed Hastings, Founder and Executive Chairman",
+        "source_url": "https://www.clay.com/fr/dossier/netflix-executives",
+        "confidence": "Verified"
+      }
+    ],
+    "meeting_prep": {
+      "discovery_questions": [
+        "How is Netflix currently approaching tier separation and pricing architecture to manage churn and expand user willingness to pay across different regional markets?",
+        "What is your strategy for optimizing content delivery infrastructure and engineering efficiency amidst ongoing global workforce expansion?",
+        "How do you plan to leverage advertising-sales staff growth to further scale the ad-supported subscription tiers?"
+      ],
+      "objections": [
+        {
+          "objection": "Netflix relies primarily on a B2C model and does not purchase traditional B2B software or corporate enterprise platforms.",
+          "response": "While the core streaming service is B2C, internal teams across infrastructure engineering, legal, data science, and marketing frequently evaluate enterprise-grade tools to support high-scale operations and nearly 18,000 employees."
+        },
+        {
+          "objection": "Our team is already fully staffed and focused on lean organizational structures.",
+          "response": "Our solution is designed precisely for lean, high-talent environments by automating workflows and increasing efficiency without requiring headcount growth."
+        }
+      ]
+    },
+    "generated_at": "2026-12-10 01:25"
+  }
+]

@@ -1,0 +1,8 @@
+streamlit
+tavily-python
+google-genai
+fpdf2
+pandas
+requests
+python-dotenv
+pydantic
