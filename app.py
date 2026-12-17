@@ -15,7 +15,7 @@ from fpdf import FPDF
 from agent import research_company
 
 st.set_page_config(
-    page_title="FuelON Bharat — Company Research & Qualification Agent",
+    page_title="Company Research & Qualification Agent",
     page_icon="🔍",
     layout="wide",
 )
