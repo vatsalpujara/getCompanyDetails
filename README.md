@@ -1,4 +1,4 @@
-# FuelON Bharat — Autonomous Company Research & Qualification Agent
+# Autonomous Company Research & Qualification Agent
 
 An interactive Streamlit application powered by live web search and LLM synthesis to research, qualify, and prepare tailored outreach briefs for B2B, B2C, and hybrid companies.
 
